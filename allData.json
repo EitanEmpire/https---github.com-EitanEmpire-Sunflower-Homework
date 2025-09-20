@@ -1,0 +1,10 @@
+{
+    "registerTest": {
+        "gender": "male",
+        "firstName": "Eitan",
+        "lastName": "Gurevich",
+        "email": "eitanGurevich2004@gmail.com",
+        "password": "111111",
+        "confirmPassword": "111111"
+    }
+}
